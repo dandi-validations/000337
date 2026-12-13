@@ -1,0 +1,82 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:44:39,503 [    INFO] Validating 21 files
+2026-12-13 02:44:57,049 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:44:57,779 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:44:58,336 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:44:59,787 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:45:01,903 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:45:02,634 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:45:03,550 [    INFO] [1/21] sub-791205802/sub-791205802_ses-PLACEHOLDER_obj-g7j7bb_icephys.nwb: 2 issues
+2026-12-13 02:45:03,637 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:45:04,514 [    INFO] [2/21] sub-791205802/sub-791205802_ses-PLACEHOLDER_obj-xdlohj_icephys.nwb: 2 issues
+2026-12-13 02:45:04,716 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:45:04,976 [    INFO] [3/21] sub-825455761/sub-825455761_ses-PLACEHOLDER_icephys.nwb: 2 issues
+2026-12-13 02:45:07,094 [    INFO] [4/21] sub-791205802/sub-791205802_ses-PLACEHOLDER_obj-10r9ed6_icephys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:10,926 [    INFO] [5/21] sub-1047717119/sub-1047717119_ses-1053917889_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:12,334 [    INFO] [6/21] sub-859638045/sub-859638045_ses-872843906_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:14,657 [    INFO] [7/21] sub-971847052/sub-971847052_ses-971847307_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:17,301 [    INFO] [8/21] sub-1047717119/sub-1047717119_ses-1053917650_icephys.nwb: 4 issues
+2026-12-13 02:45:19,814 [    INFO] [9/21] sub-681539651/sub-681539651_ses-PLACEHOLDER_obj-v5bwie_icephys.nwb: 2 issues
+2026-12-13 02:45:19,986 [    INFO] [10/21] sub-681539651/sub-681539651_ses-PLACEHOLDER_obj-taag8t_icephys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:21,798 [    INFO] [11/21] sub-971847052/sub-971847052_ses-971847789_icephys.nwb: 4 issues
+2026-12-13 02:45:25,881 [    INFO] [12/21] sub-681561759/sub-681561759_ses-PLACEHOLDER_icephys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:27,365 [    INFO] [13/21] sub-893495139/sub-893495139_ses-901315954_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:27,727 [    INFO] [14/21] sub-1089233462/sub-1089233462_ses-1089235664_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:28,555 [    INFO] [15/21] sub-1089233462/sub-1089233462_ses-1089235110_icephys.nwb: 4 issues
+2026-12-13 02:45:28,759 [    INFO] [16/21] sub-701201569/sub-701201569_ses-PLACEHOLDER_icephys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:42,692 [    INFO] [17/21] sub-1089230952/sub-1089230952_ses-1089231177_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:45,465 [    INFO] [18/21] sub-1089230952/sub-1089230952_ses-1089232011_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:45,918 [    INFO] [19/21] sub-847868497/sub-847868497_ses-847870440_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:46,504 [    INFO] [20/21] sub-847868497/sub-847868497_ses-847870147_icephys.nwb: 4 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/core.py:50: UserWarning: Use of icephys_filtering has been removed in PyNWB 4.0. Use the IntracellularElectrode.filtering field instead.
+  warn(error_msg)
+2026-12-13 02:45:47,147 [    INFO] [21/21] sub-847868497/sub-847868497_ses-847870571_icephys.nwb: 4 issues
+2026-12-13 02:45:48,450 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 89
+By severity:
+  ERROR: 39
+  WARNING: 29
+  INFO: 21
+By validator:
+  pynwb: 39
+  nwbinspector: 29
+  dandi: 21
+By standard:
+  NWB: 39
+  N/A: 29
+  DANDI-LAYOUT: 21
+2026-12-13 02:45:48,450 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.44.36Z-4144.log
+2026-12-13 02:45:49,308 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.45.49Z-10580.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
