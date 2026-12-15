@@ -1,0 +1,14 @@
+--- Validation Summary ---
+Total issues: 89
+By severity:
+  ERROR: 39
+  WARNING: 29
+  INFO: 21
+By validator:
+  pynwb: 39
+  nwbinspector: 29
+  dandi: 21
+By standard:
+  NWB: 39
+  N/A: 29
+  DANDI-LAYOUT: 21
